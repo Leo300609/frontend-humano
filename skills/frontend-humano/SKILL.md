@@ -9,7 +9,7 @@ O objetivo é que quem abrir o site pense "que estúdio fez isso?" e nunca "isso
 
 ## Antes de codar: defina uma direção
 
-Escreva para você mesmo (e mostre ao usuário em 3–5 linhas) uma direção visual antes de qualquer código:
+Antes de qualquer código, defina para você mesmo uma direção visual (não precisa parar para pedir aprovação: siga direto e explique a direção na entrega):
 
 - **Referência de mundo real:** de onde vem a estética? Revista impressa, sinalização suíça, embalagem artesanal, interface de equipamento analógico, cartaz de cinema dos anos 70, catálogo de arquitetura... Puxe da área do próprio negócio. Uma padaria pode lembrar papel kraft e carimbo; um escritório de advocacia, papel timbrado e tipografia serifada clássica.
 - **Uma ideia memorável:** um elemento que só esse site tem (um cursor customizado, uma grade de fotos que se recompõe, números gigantes, uma linha que costura as seções, uma textura).
@@ -68,8 +68,13 @@ Texto genérico denuncia IA tanto quanto o visual.
 - Responsivo de verdade: pense o mobile como composição própria, não só empilhando colunas.
 - Acessibilidade: contraste AA, foco visível e estilizado, navegação por teclado, `aria-label` onde precisa.
 - Desempenho: fontes com `font-display: swap` e preconnect, imagens otimizadas, nada de bibliotecas pesadas sem necessidade.
-- Estados completos: hover, foco, ativo, desabilitado, carregando, vazio, erro.
+- Estados completos para o que existir na interface: hover, foco e ativo sempre; desabilitado, carregando, vazio e erro onde houver formulários, listas ou dados.
 
 ## Revisão final: o teste do "cheiro de IA"
 
-Antes de entregar, leia `references/checklist-anti-ia.md` e passe a página por ele. Se encontrar algum item, corrija antes de mostrar ao usuário. Na entrega, diga em 2–3 linhas a direção visual escolhida e o porquê, para o usuário poder ajustar.
+Antes de entregar, leia `references/checklist-anti-ia.md` e passe a página por ele. Se encontrar algum item, corrija antes de mostrar ao usuário.
+
+## Entrega
+
+- Em 3–5 linhas: a direção visual escolhida, a referência de mundo real e o elemento memorável, e por quê, para o usuário poder ajustar.
+- Se faltaram dados reais (endereço, preços, horários, nomes, fotos), use valores plausíveis e específicos no site e **liste-os** na entrega para o usuário revisar e trocar.
