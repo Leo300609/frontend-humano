@@ -34,7 +34,7 @@ Se o usuário já tem marca (cores, logo, fonte), ela manda. A direção se cons
 
 Um site humano e moderno tem **presença**. Ele ocupa a tela com segurança, não fica tímido no meio de um mar de vazio.
 
-- **Primeira dobra (hero) é uma composição completa:** ocupa pelo menos a altura da tela (`min-height: 100svh` ou perto disso) e tem **dois protagonistas que se equilibram**: o título e um visual forte (ilustração SVG grande, composição de fotos, objeto gráfico da marca, mockup) ocupando de 40% a 60% da largura no desktop. O visual é grande e está ancorado na composição, não é um enfeite pequeno num canto.
+- **Primeira dobra (hero) é uma composição completa:** ocupa pelo menos a altura da tela (`min-height: 100svh` ou perto disso) e tem **dois protagonistas que se equilibram**: o título e um visual forte (ilustração SVG grande, composição de fotos, objeto gráfico da marca, mockup) ocupando de 40% a 60% da largura no desktop. O visual é grande e está ancorado na composição, não é um enfeite pequeno num canto. No celular, o visual também aparece na primeira tela (entre o título e o texto, ou atrás do título), não empurrado para baixo.
 - **Escala generosa:** no desktop, texto de corpo de 18–20px, subtítulos de 22–28px, botões grandes (altura de 52–60px, padding horizontal generoso), cards e imagens grandes. Containers largos (1200–1400px) e seções que usam a largura toda quando faz sentido (faixas coloridas, imagens de ponta a ponta).
 - **Cada seção tem um visual protagonista**, não só texto em lista. Uma seção de "números" vira números gigantes sobre formas coloridas, não uma tabela com linhas finas.
 - **Profundidade e camadas:** elementos que se sobrepõem (uma foto sobre uma forma colorida, um selo sobre a borda de uma imagem), sombras suaves e longas, texturas (grain), fundos que mudam de cor entre seções com transição curva.
@@ -46,7 +46,7 @@ Layout feito só de retângulos retos, tabelas e linhas finas parece planilha. P
 - Cantos arredondados generosos e **variados** (24–48px em painéis grandes, botões em pílula, imagens com máscaras curvas ou em arco usando `border-radius` assimétrico ou `clip-path`).
 - Divisões entre seções com curvas, ondas ou arcos em SVG, em vez de uma linha reta.
 - Formas orgânicas e círculos da identidade como fundo de elementos, elementos levemente rotacionados, selos circulares, textos em curva (`textPath` em SVG).
-- Listas e cardápios como cartões arredondados com destaque visual, não linhas de tabela.
+- Cartões, listas e cardápios sempre com cantos arredondados e destaque visual, nunca linhas de tabela nem cartões de canto reto.
 - Linhas retas e grades rígidas só como contraponto pontual, nunca como a estrutura principal do site.
 
 ## Composição: nada jogado, nenhum buraco
@@ -97,7 +97,7 @@ Texto genérico denuncia IA tanto quanto o visual.
 
 Antes de entregar, leia `references/checklist-anti-ia.md` e passe a página por ele. Se encontrar algum item, corrija antes de mostrar ao usuário.
 
-**Olhe a página de verdade.** Se você tem um navegador disponível (prévia, browser, Playwright), abra a página em **1440px** e em **390px** de largura, tire captura de cada seção rolando até o fim e confira: a primeira tela está cheia e equilibrada? Tem alguma zona vazia, elemento solto ou seção em branco? O visual tem presença ou parece miúdo? Corrija e olhe de novo. Muitos problemas de composição só aparecem assim.
+**Olhe a página de verdade.** Se você tem um navegador disponível (prévia, browser, Playwright), abra a página em **1440px** e em **390px** de largura, tire captura de cada seção rolando até o fim e confira: a primeira tela está cheia e equilibrada? Tem alguma zona vazia, elemento solto ou seção em branco? O visual tem presença ou parece miúdo? Corrija e olhe de novo. Muitos problemas de composição só aparecem assim. Se o navegador perder o tamanho emulado ao navegar, defina o tamanho de novo depois de cada navegação; para as capturas, desligue temporariamente `scroll-behavior: smooth` para a rolagem parar no lugar certo.
 
 ## Entrega
 
