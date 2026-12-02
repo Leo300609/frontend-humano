@@ -1,0 +1,11 @@
+{
+  "name": "frontend-humano",
+  "owner": { "name": "Leo300609", "url": "https://github.com/Leo300609" },
+  "plugins": [
+    {
+      "name": "frontend-humano",
+      "source": "./",
+      "description": "Sites e interfaces com visual de estúdio de design humano: tipografia com caráter, paleta própria, animações com propósito e zero clichês de IA."
+    }
+  ]
+}
