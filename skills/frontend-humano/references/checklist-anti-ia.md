@@ -17,6 +17,17 @@ Passe a página por esta lista antes de entregar. Cada "sim" é algo para corrig
 - [ ] Todas as seções têm a mesma largura, o mesmo espaçamento e a mesma estrutura?
 - [ ] Não há nenhum elemento memorável que só este site tem?
 
+## Presença e formas
+- [ ] Na primeira tela, existe uma área grande vazia ao lado ou abaixo do título?
+- [ ] O visual principal do hero é pequeno ou fica num canto em vez de dividir o protagonismo com o título?
+- [ ] O texto de corpo está abaixo de 18px no desktop, ou os botões estão pequenos?
+- [ ] O conteúdo ocupa uma faixa estreita no centro, com muito vazio nas laterais, numa tela de 1440px?
+- [ ] A estrutura principal é feita de retângulos retos, tabelas ou linhas finas (cara de planilha)?
+- [ ] As divisões entre seções são todas retas?
+- [ ] Há alguma seção só de texto, sem um visual protagonista?
+- [ ] Algum elemento está solto, sem se alinhar a nada?
+- [ ] Alguma seção fica em branco se o JavaScript ou a animação não rodarem?
+
 ## Ícones e imagens
 - [ ] Há emojis sendo usados como ícones (🚀 ✨ 💡 🔒 ⚡)?
 - [ ] Cada item de lista ou card tem um ícone decorativo por reflexo?

@@ -30,11 +30,33 @@ Se o usuário já tem marca (cores, logo, fonte), ela manda. A direção se cons
 - Evite o gradiente roxo→azul/rosa, neon sobre fundo escuro genérico e glassmorphism por padrão. Se usar gradiente, que seja sutil, com cores da paleta, ou como textura (grain/noise).
 - Defina tudo em variáveis CSS (`--cor-fundo`, `--cor-tinta`, `--cor-acento`...) e confira contraste AA.
 
-## Layout e composição
+## Presença: nada de design fraco ou miúdo
 
-- Fuja da sequência "hero centralizado → 3 cards com ícone → depoimentos → CTA". Varie: texto alinhado à esquerda com imagem que sangra a margem, grade editorial assimétrica, seções com larguras diferentes, elementos que quebram a grade de propósito.
-- Ritmo: alterne seções densas e respiradas. Espaço em branco generoso é sinal de confiança.
-- Use detalhes de acabamento: filetes finos, numeração de seções (01, 02...), legendas, rótulos pequenos, bordas com propósito.
+Um site humano e moderno tem **presença**. Ele ocupa a tela com segurança, não fica tímido no meio de um mar de vazio.
+
+- **Primeira dobra (hero) é uma composição completa:** ocupa pelo menos a altura da tela (`min-height: 100svh` ou perto disso) e tem **dois protagonistas que se equilibram**: o título e um visual forte (ilustração SVG grande, composição de fotos, objeto gráfico da marca, mockup) ocupando de 40% a 60% da largura no desktop. O visual é grande e está ancorado na composição, não é um enfeite pequeno num canto.
+- **Escala generosa:** no desktop, texto de corpo de 18–20px, subtítulos de 22–28px, botões grandes (altura de 52–60px, padding horizontal generoso), cards e imagens grandes. Containers largos (1200–1400px) e seções que usam a largura toda quando faz sentido (faixas coloridas, imagens de ponta a ponta).
+- **Cada seção tem um visual protagonista**, não só texto em lista. Uma seção de "números" vira números gigantes sobre formas coloridas, não uma tabela com linhas finas.
+- **Profundidade e camadas:** elementos que se sobrepõem (uma foto sobre uma forma colorida, um selo sobre a borda de uma imagem), sombras suaves e longas, texturas (grain), fundos que mudam de cor entre seções com transição curva.
+
+## Formas: nada quadrado e duro
+
+Layout feito só de retângulos retos, tabelas e linhas finas parece planilha. Prefira formas com curvas e movimento:
+
+- Cantos arredondados generosos e **variados** (24–48px em painéis grandes, botões em pílula, imagens com máscaras curvas ou em arco usando `border-radius` assimétrico ou `clip-path`).
+- Divisões entre seções com curvas, ondas ou arcos em SVG, em vez de uma linha reta.
+- Formas orgânicas e círculos da identidade como fundo de elementos, elementos levemente rotacionados, selos circulares, textos em curva (`textPath` em SVG).
+- Listas e cardápios como cartões arredondados com destaque visual, não linhas de tabela.
+- Linhas retas e grades rígidas só como contraponto pontual, nunca como a estrutura principal do site.
+
+## Composição: nada jogado, nenhum buraco
+
+- **Sem zonas mortas:** em cada tela (especialmente a primeira), olhe a composição inteira. Se um lado tem um título enorme e o outro está vazio, a composição está quebrada. Equilibre com o visual protagonista.
+- **Tudo ancorado:** cada elemento se alinha a outro (mesma linha de base, mesma coluna, mesma borda) ou está deliberadamente sobreposto. Nenhum elemento pequeno solto num canto.
+- Use CSS Grid para compor de verdade: áreas nomeadas, colunas assimétricas (ex.: 7/5), elementos que atravessam colunas.
+- Fuja da sequência "hero centralizado → 3 cards com ícone → depoimentos → CTA". Varie a estrutura de cada seção.
+- Ritmo: alterne seções cheias e respiradas, cores de fundo, e alinhamentos. Espaço em branco é intencional, entre blocos, não um buraco dentro de um bloco.
+- Detalhes de acabamento: numeração de seções, legendas, rótulos, selos.
 - Hierarquia clara: em cada seção, o olho sabe para onde ir primeiro.
 
 ## Ícones e imagens
@@ -53,6 +75,7 @@ Animação boa é a que você sente mas não nota. Ela guia o olho e dá retorno
 - **Momentos especiais (1 ou 2 por site, não em tudo):** título com letras entrando em sequência, imagem com parallax sutil, contador numérico, marquee, cursor customizado, transição entre páginas.
 - Ferramentas: CSS (`transition`, `@keyframes`, `animation-timeline: view()` quando suportado), IntersectionObserver, ou Motion/GSAP quando o projeto pedir algo mais elaborado.
 - Anime só `transform` e `opacity` para manter 60fps.
+- **O conteúdo nunca depende da animação para existir.** Ele é visível por padrão; o JavaScript adiciona a classe que esconde e revela só depois de carregar (ex.: `document.documentElement.classList.add('js')` e o estado escondido em `.js .revelar`). Assim, se o script falhar ou o observador não disparar, a seção não fica em branco.
 - Sempre respeite `@media (prefers-reduced-motion: reduce)` desligando ou reduzindo os movimentos.
 
 ## Texto (copy)
@@ -73,6 +96,8 @@ Texto genérico denuncia IA tanto quanto o visual.
 ## Revisão final: o teste do "cheiro de IA"
 
 Antes de entregar, leia `references/checklist-anti-ia.md` e passe a página por ele. Se encontrar algum item, corrija antes de mostrar ao usuário.
+
+**Olhe a página de verdade.** Se você tem um navegador disponível (prévia, browser, Playwright), abra a página em **1440px** e em **390px** de largura, tire captura de cada seção rolando até o fim e confira: a primeira tela está cheia e equilibrada? Tem alguma zona vazia, elemento solto ou seção em branco? O visual tem presença ou parece miúdo? Corrija e olhe de novo. Muitos problemas de composição só aparecem assim.
 
 ## Entrega
 
