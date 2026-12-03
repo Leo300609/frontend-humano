@@ -1,6 +1,6 @@
 # Checklist anti "cara de IA"
 
-Passe a página por esta lista antes de entregar. Cada "sim" é algo para corrigir.
+Passe a página por esta lista antes de entregar. Cada "sim" é algo para corrigir, exceto quando a direção visual escolhida pede aquilo de propósito. Em dashboards, telas de sistema e componentes, pule os itens que só fazem sentido em landing page.
 
 ## Visual
 - [ ] O fundo é branco puro ou preto puro sem nenhuma temperatura?

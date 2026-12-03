@@ -7,6 +7,12 @@ description: Cria sites, landing pages, interfaces e componentes front-end com v
 
 O objetivo é que quem abrir o site pense "que estúdio fez isso?" e nunca "isso foi gerado por IA". Sites de IA se denunciam porque repetem as mesmas escolhas seguras: são a média de tudo. Design humano é feito de **decisões específicas** para **aquele** negócio. Cada escolha abaixo existe para fugir da média.
 
+## Onde cada regra se aplica
+
+- **Sites e landing pages:** todas as regras abaixo.
+- **Dashboards, telas de sistema e componentes:** valem tipografia, cor, ícones, texto, acessibilidade e estados. Não force primeira tela em altura total, visual protagonista, divisões em curva nem escala de landing page; priorize leitura e densidade de informação. Tabelas são bem-vindas para dados.
+- **Direção visual manda nas formas:** se a referência escolhida pedir retas e grade rígida (sinalização suíça, jornal, catálogo técnico), siga a referência. As regras de curvas são o padrão quando ela não pede o contrário.
+
 ## Antes de codar: defina uma direção
 
 Antes de qualquer código, defina para você mesmo uma direção visual (não precisa parar para pedir aprovação: siga direto e explique a direção na entrega):
@@ -21,7 +27,7 @@ Se o usuário já tem marca (cores, logo, fonte), ela manda. A direção se cons
 
 - Escolha um par com personalidade: uma fonte de títulos marcante + uma de texto bem legível. Boas fontes gratuitas para fugir do óbvio: Fraunces, Instrument Serif, DM Serif Display, Playfair Display, Bricolage Grotesque, Space Grotesk, Syne, Clash Display/General Sans/Satoshi (Fontshare), Manrope, Outfit, IBM Plex, JetBrains Mono para detalhes.
 - Evite Inter, Roboto, Arial ou fonte do sistema como única fonte do site: é a assinatura do padrão de IA.
-- Use escala tipográfica com contraste forte: títulos realmente grandes (`clamp()` para fluidez), texto confortável (16–18px, linha de 1.5–1.7, 60–75 caracteres por linha).
+- Use escala tipográfica com contraste forte: títulos realmente grandes (`clamp()` para fluidez), texto confortável (16–18px no celular, 18–20px no desktop; linha de 1.5–1.7, 60–75 caracteres por linha).
 - Detalhes que parecem humanos: `letter-spacing` ajustado em títulos grandes (levemente negativo), versalete ou caixa-alta com espaçamento em rótulos pequenos, números tabulares em dados, `text-wrap: balance` em títulos.
 
 ## Cor
